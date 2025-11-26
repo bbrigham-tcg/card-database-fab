@@ -1,0 +1,671 @@
+id,name,type,cost,defense,life,intellect,text,printings,image_url,local_image_path,pitch,power,url
+SUP000-CF,Authority of Ataya,Generic Resource - Gem,,,,,"Legendary
+
+When this is pitched, defense reaction cards cost opponents an additional  to play this turn.",Super Slam: SUP000-CF | Super Slam: SUP000-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP000-CF.webp,images/SUP000-CF.png,3,,https://cards.fabtcg.com/card/authority-of-ataya-3/SUP000-CF/
+SUP001,"Tuffnut, Bumbling Hulkster",Revered Brute Hero,,,40,3,"Instant — : Pitch the top card of your deck. If it has 6 or more , the crowd cheers you.
+
+Whenever the crowd cheers you, create a Toughness token.",Calling - Super Slam: HER146-ARF | Super Slam: SUP001 | Super Slam: SUP001-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP001.webp,images/SUP001.png,,,https://cards.fabtcg.com/card/tuffnut-bumbling-hulkster/SUP001/
+SUP002,Tuffnut,Revered Brute Hero - Young,,,20,3,"Instant — : Pitch the top card of your deck. If it has 6 or more , the crowd cheers you.
+
+Whenever the crowd cheers you, create a Toughness token.",Super Slam: SUP002 | Super Slam: SUP002-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP002.webp,images/SUP002.png,,,https://cards.fabtcg.com/card/tuffnut/SUP002/
+SUP003,Tough Leather Boots,Revered Brute Equipment - Legs,,1,,,"If you control a Toughness and a Vigor token, this gets +2.
+
+Blade Break",Super Slam: SUP003 | Super Slam: SUP003-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP003.webp,images/SUP003.png,,,https://cards.fabtcg.com/card/tough-leather-boots/SUP003/
+SUP004,Good Natured Brutality,Revered Brute Action - Attack,2,0,,,"When this defends, if you have no cards in hand, it gets +6 and the crowd cheers you.",Super Slam: SUP004 | Super Slam: SUP004-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP004.webp,images/SUP004.png,2,6,https://cards.fabtcg.com/card/good-natured-brutality-2/SUP004/
+SUP005,Jaws of Victory,Revered Brute Action - Attack,2,3,,,"When this attacks a hero, if you have less  than them, the crowd cheers you.
+
+If you've been cheered this turn, this gets go again.",Super Slam: SUP005 | Super Slam: SUP005-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP005.webp,images/SUP005.png,1,6,https://cards.fabtcg.com/card/jaws-of-victory-1/SUP005/
+SUP006,Wind Up the Crowd,Revered Brute Action - Attack,3,0,,,Instant — Discard this: Create a Toughness and a Vigor token.,GEM - Pack 3: GEM085 | GEM - Pack 3: GEM085-RF | Super Slam: SUP006 | Super Slam: SUP006-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP006.webp,images/SUP006.png,3,6,https://cards.fabtcg.com/card/wind-up-the-crowd-3/SUP006/
+SUP007,Numbskull Charm,Revered Brute Instant,0,,,,"Choose any number;
+
+Destroy a Confidence or Might token.
+
+The crowd cheers you.
+
+Pitch the top card of your deck. If it has 6 or more , create a Vigor token.",World Premiere - Super Slam: FAB370-MV | Super Slam: SUP007,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP007.webp,images/SUP007.png,2,,https://cards.fabtcg.com/card/numbskull-charm-2/SUP007/
+SUP008,Old Leather and Vim,Revered Brute Action - Attack,2,3,,,"If you control a Toughness or Vigor token, this gets +1.
+
+When this hits a hero, create a Toughness and a Vigor token.",Pre-release - Super Slam: LGS418-CF | Super Slam: SUP008 | Super Slam: SUP008-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP008.webp,images/SUP008.png,1,6,https://cards.fabtcg.com/card/old-leather-and-vim-1/SUP008/
+SUP009,"Pleiades, Superstar",Revered Guardian Hero,,,40,4,"Instant — , remove a suspense counter from an aura you control: You may put a suspense counter on an aura of suspense you control.
+
+Whenever the crowd cheers you, create a Confidence token.","Armory Deck - Pleiades, Superstar: APS001 | Calling - Super Slam: HER147-RF | Super Slam: SUP009 | Super Slam: SUP009-MV",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP009.webp,images/SUP009.png,,,https://cards.fabtcg.com/card/pleiades-superstar/SUP009/
+SUP010,Pleiades,Revered Guardian Hero - Young,,,20,4,"Instant — , remove a suspense counter from an aura you control: You may put a suspense counter on an aura of suspense you control.
+
+Whenever the crowd cheers you, create a Confidence token.","Armory Deck - Pleiades, Superstar: APS002 | Super Slam: SUP010 | Super Slam: SUP010-MV",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP010.webp,images/SUP010.png,,,https://cards.fabtcg.com/card/pleiades/SUP010/
+SUP011,Plate of Tough Love,Revered Guardian Equipment - Chest,,1,,,"If you control a Confidence and a Toughness token, this gets +2.
+
+Blade Break",Super Slam: SUP011 | Super Slam: SUP011-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP011.webp,images/SUP011.png,,,https://cards.fabtcg.com/card/plate-of-tough-love/SUP011/
+SUP012,Cries of Encore,Revered Guardian Action - Attack,3,3,,,"When this attacks a hero, if you have less  than them, the crowd cheers you.
+
+If you've been cheered this turn, this gets ""When this hits a hero, you may play an aura of suspense from your graveyard this turn.""",Super Slam: SUP012 | Super Slam: SUP012-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP012.webp,images/SUP012.png,1,7,https://cards.fabtcg.com/card/cries-of-encore-1/SUP012/
+SUP013,Thespian Charm,Revered Guardian Instant,0,,,,"Choose any number;
+
+Destroy a Might or Vigor token.
+
+The crowd cheers you.
+
+Return an aura permanent you control to its owner's hand.","Armory Deck - Pleiades, Superstar: APS014 | World Premiere - Super Slam: FAB371-MV | Super Slam: SUP013",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP013.webp,images/SUP013.png,2,,https://cards.fabtcg.com/card/thespian-charm-2/SUP013/
+SUP014,Up on a Pedestal,Revered Guardian Instant - Aura,0,2,,,"Suspense
+
+When this enters or leaves the arena, you may put a Revered or Guardian attack action card from your graveyard on top of your deck.","Armory Deck - Pleiades, Superstar: APS028 | Super Slam: SUP014 | Super Slam: SUP014-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP014.webp,images/SUP014.png,3,,https://cards.fabtcg.com/card/up-on-a-pedestal-3/SUP014/
+SUP015,Turning Point,Revered Guardian Block,,2,,,"When this defends, if you have less  than the attacking hero, the crowd cheers you.
+
+While this is defending, if you've been cheered this turn, it gets +3.","Armory Deck - Pleiades, Superstar: APS030 | Armory Deck - Pleiades, Superstar: APS030-CC | GEM - Pack 3: GEM086 | GEM - Pack 3: GEM086-RF | Super Slam: SUP015 | Super Slam: SUP015-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP015.webp,images/SUP015.png,3,,https://cards.fabtcg.com/card/turning-point-3/SUP015/
+SUP016,Uplifting Performance,Revered Guardian Action - Attack,3,3,,,"If you control a Confidence or Toughness token, this gets +1.
+
+When this hits a hero, create a Confidence and a Toughness token.","Armory Deck - Pleiades, Superstar: APS020 | Armory Deck - Pleiades, Superstar: APS020-CC | Pre-release - Super Slam: LGS419-CF | Super Slam: SUP016 | Super Slam: SUP016-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP016.webp,images/SUP016.png,3,5,https://cards.fabtcg.com/card/uplifting-performance-3/SUP016/
+SUP017,Helm of the Adored,Revered Equipment - Head,,1,,,"When this defends, the crowd cheers you.
+
+Blade Break",Super Slam: SUP017 | Super Slam: SUP017-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP017.webp,images/SUP017.png,,,https://cards.fabtcg.com/card/helm-of-the-adored/SUP017/
+SUP018,Hold Firm,Revered Equipment - Arms,,1,,,"Action — , destroy this: Create 3 Toughness tokens. Activate this only if you have less  than each other hero. Go again
+
+Blade Break",Super Slam: SUP018 | Super Slam: SUP018-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP018.webp,images/SUP018.png,,,https://cards.fabtcg.com/card/hold-firm/SUP018/
+SUP019,Crowd Goes Wild,Revered Action - Attack,3,3,,,"If you've been cheered this turn, this costs  less to play.",Calling - Super Slam: FAB376-CF | Super Slam: SUP019 | Super Slam: SUP019-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP019.webp,images/SUP019.png,2,6,https://cards.fabtcg.com/card/crowd-goes-wild-2/SUP019/
+SUP020,No Hero Stands Alone,Revered Action - Attack,3,0,,,"While this is in any zone, if you've controlled a Toughness token this turn, this gets +3 and ambush.
+
+When this defends, clash with the attacking hero. The winner may choose an attacking or defending card to get -3 -3 this chain link.",Super Slam: SUP020 | Super Slam: SUP020-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP020.webp,images/SUP020.png,2,6,https://cards.fabtcg.com/card/no-hero-stands-alone-2/SUP020/
+SUP021,A Good Clean Fight,Revered Action - Attack,3,3,,,"If this is attacking a hero, non-equipment cards they own lose and can't gain abilities.",GEM - Pack 3: GEM088 | GEM - Pack 3: GEM088-RF | Super Slam: SUP021 | Super Slam: SUP021-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP021.webp,images/SUP021.png,1,7,https://cards.fabtcg.com/card/a-good-clean-fight-1/SUP021/
+SUP022,Escalate Order,Revered Action - Attack,2,3,,,"When this attacks, if you control a Toughness token, create 3 more.",Super Slam: SUP022 | Super Slam: SUP022-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP022.webp,images/SUP022.png,1,6,https://cards.fabtcg.com/card/escalate-order-1/SUP022/
+SUP023,Old Favorite,Revered Action - Attack,3,3,,,"When this attacks, if you've been cheered this turn, create a Toughness token.
+
+When this defends, if it has 6 or more , put it on the bottom of its owner's deck when the combat chain closes.",Super Slam: SUP023 | Super Slam: SUP023-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP023.webp,images/SUP023.png,2,6,https://cards.fabtcg.com/card/old-favorite-2/SUP023/
+SUP024,Tame the Beastly Behavior,Revered Action - Attack,3,3,,,"When this attacks a Reviled hero, this gets +1.
+
+When this hits a Reviled hero, put a card from their arsenal on the bottom of their deck.",Super Slam: SUP024 | Super Slam: SUP024-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP024.webp,images/SUP024.png,1,7,https://cards.fabtcg.com/card/tame-the-beastly-behavior-1/SUP024/
+SUP025,Renounce Violence,Revered Instant,0,,,,Destroy up to 3 Might tokens. Create a Toughness token for each token destroyed this way.,Super Slam: SUP025 | Super Slam: SUP025-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP025.webp,images/SUP025.png,3,,https://cards.fabtcg.com/card/renounce-violence-3/SUP025/
+SUP026,Never Give Up,Revered Block,,3,,,"Instant — , put this on the bottom of your deck: Target defending action card gets +3 this chain link. Activate this only while it's in your graveyard, you have less  than each other hero, and you've been cheered this turn.","Armory Deck - Pleiades, Superstar: APS015 | Super Slam: SUP026 | Super Slam: SUP026-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP026.webp,images/SUP026.png,2,,https://cards.fabtcg.com/card/never-give-up-2/SUP026/
+SUP027,Comeback Kid,Revered Action - Attack,3,3,,,"When this attacks a hero, if you have less  than them, the crowd cheers you.
+
+If you've been cheered this turn, this gets +1.",Calling - Super Slam: FAB377-RF | Super Slam: SUP027 | Super Slam: SUP027-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP027.webp,images/SUP027.png,1,7,https://cards.fabtcg.com/card/comeback-kid-1/SUP027/
+SUP028,Comeback Kid,Revered Action - Attack,3,3,,,"When this attacks a hero, if you have less  than them, the crowd cheers you.
+
+If you've been cheered this turn, this gets +1.",Calling - Super Slam: FAB378-RF | Super Slam: SUP028 | Super Slam: SUP028-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP028.webp,images/SUP028.png,2,6,https://cards.fabtcg.com/card/comeback-kid-2/SUP028/
+SUP029,Comeback Kid,Revered Action - Attack,3,3,,,"When this attacks a hero, if you have less  than them, the crowd cheers you.
+
+If you've been cheered this turn, this gets +1.","Armory Deck - Pleiades, Superstar: APS017 | Armory Deck - Pleiades, Superstar: APS017-CC | Calling - Super Slam: FAB379-RF | Super Slam: SUP029 | Super Slam: SUP029-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP029.webp,images/SUP029.png,3,5,https://cards.fabtcg.com/card/comeback-kid-3/SUP029/
+SUP030,Disarm,Revered Action - Attack,3,3,,,"When this attacks, if you've been cheered this turn, create a Toughness token.
+
+When this defends, if it has 6 or more , the attacking hero puts a card from their hand on the bottom of their deck.",Super Slam: SUP030 | Super Slam: SUP030-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP030.webp,images/SUP030.png,2,6,https://cards.fabtcg.com/card/disarm-2/SUP030/
+SUP031,Disembody,Revered Action - Attack,3,3,,,"When this attacks, if you've been cheered this turn, create a Toughness token.
+
+When this defends, if it has 6 or more , the attacking hero puts an aura they control on the bottom of their deck.",Super Slam: SUP031 | Super Slam: SUP031-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP031.webp,images/SUP031.png,1,7,https://cards.fabtcg.com/card/disembody-1/SUP031/
+SUP032,Disperse,Revered Action - Attack,3,3,,,"When this attacks, if you've been cheered this turn, create a Toughness token.
+
+When this defends, if it has 6 or more , the attacking hero puts a card from their arsenal on the bottom of their deck.",Super Slam: SUP032 | Super Slam: SUP032-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP032.webp,images/SUP032.png,3,5,https://cards.fabtcg.com/card/disperse-3/SUP032/
+SUP033,Fight Fair,Revered Action - Attack,2,2,,,"If this is defended by a Reviled card, this gets +1.
+
+When this hits a Reviled hero, put this on the bottom of its owner's deck.",Super Slam: SUP033 | Super Slam: SUP033-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP033.webp,images/SUP033.png,1,6,https://cards.fabtcg.com/card/fight-fair-1/SUP033/
+SUP034,Shining Courage,Revered Instant,0,,,,"Up to one target defending action card gets +3 this turn.
+
+The crowd cheers you.",GEM - Pack 3: GEM090 | GEM - Pack 3: GEM090-RF | Super Slam: SUP034 | Super Slam: SUP034-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP034.webp,images/SUP034.png,1,,https://cards.fabtcg.com/card/shining-courage-1/SUP034/
+SUP035,Will of the Crowd,Revered Block,,2,,,"When this defends, if you've been cheered this turn, defending action cards get +3 this chain link.",Super Slam: SUP035 | Super Slam: SUP035-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP035.webp,images/SUP035.png,3,,https://cards.fabtcg.com/card/will-of-the-crowd-3/SUP035/
+SUP036,Dig In,Revered Action - Attack,3,3,,,"When this defends, you may pay up to . Create that many Toughness tokens.",Battle Hardened - Super Slam: FAB384-RF | Super Slam: SUP036 | Super Slam: SUP036-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP036.webp,images/SUP036.png,1,7,https://cards.fabtcg.com/card/dig-in-1/SUP036/
+SUP037,Dig In,Revered Action - Attack,3,3,,,"When this defends, you may pay up to . Create that many Toughness tokens.",Battle Hardened - Super Slam: FAB385-RF | Super Slam: SUP037 | Super Slam: SUP037-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP037.webp,images/SUP037.png,2,6,https://cards.fabtcg.com/card/dig-in-2/SUP037/
+SUP038,Dig In,Revered Action - Attack,3,3,,,"When this defends, you may pay up to . Create that many Toughness tokens.",Battle Hardened - Super Slam: FAB386-RF | Super Slam: SUP038 | Super Slam: SUP038-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP038.webp,images/SUP038.png,3,5,https://cards.fabtcg.com/card/dig-in-3/SUP038/
+SUP039,Empowering Ruckus,Revered Action - Attack,3,3,,,"If you've been cheered this turn, this gets +1.",Super Slam: SUP039 | Super Slam: SUP039-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP039.webp,images/SUP039.png,2,6,https://cards.fabtcg.com/card/empowering-ruckus-2/SUP039/
+SUP040,Fight from Behind,Revered Action - Attack,2,2,,,"When this attacks or defends, if you have less  than each other hero, the crowd cheers you.",Super Slam: SUP040 | Super Slam: SUP040-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP040.webp,images/SUP040.png,1,6,https://cards.fabtcg.com/card/fight-from-behind-1/SUP040/
+SUP041,Fight from Behind,Revered Action - Attack,2,2,,,"When this attacks or defends, if you have less  than each other hero, the crowd cheers you.",Super Slam: SUP041 | Super Slam: SUP041-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP041.webp,images/SUP041.png,2,5,https://cards.fabtcg.com/card/fight-from-behind-2/SUP041/
+SUP042,Fight from Behind,Revered Action - Attack,2,2,,,"When this attacks or defends, if you have less  than each other hero, the crowd cheers you.",Super Slam: SUP042 | Super Slam: SUP042-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP042.webp,images/SUP042.png,3,4,https://cards.fabtcg.com/card/fight-from-behind-3/SUP042/
+SUP043,Rapturous Applause,Revered Action - Attack,3,3,,,"When you win a clash revealing this, the crowd cheers you.",Super Slam: SUP043 | Super Slam: SUP043-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP043.webp,images/SUP043.png,1,7,https://cards.fabtcg.com/card/rapturous-applause-1/SUP043/
+SUP044,Rapturous Applause,Revered Action - Attack,3,3,,,"When you win a clash revealing this, the crowd cheers you.",GEM - Pack 3: GEM089 | GEM - Pack 3: GEM089-RF | Super Slam: SUP044 | Super Slam: SUP044-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP044.webp,images/SUP044.png,2,6,https://cards.fabtcg.com/card/rapturous-applause-2/SUP044/
+SUP045,Rapturous Applause,Revered Action - Attack,3,3,,,"When you win a clash revealing this, the crowd cheers you.",Super Slam: SUP045 | Super Slam: SUP045-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP045.webp,images/SUP045.png,3,5,https://cards.fabtcg.com/card/rapturous-applause-3/SUP045/
+SUP046,Tough Smashup,Revered Action - Attack,3,3,,,"When this defends, clash with the attacking hero. The winner creates a Toughness token. You may put your revealed card on the bottom of its owner's deck.",Super Slam: SUP046 | Super Slam: SUP046-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP046.webp,images/SUP046.png,1,7,https://cards.fabtcg.com/card/tough-smashup-1/SUP046/
+SUP047,Tough Smashup,Revered Action - Attack,3,3,,,"When this defends, clash with the attacking hero. The winner creates a Toughness token. You may put your revealed card on the bottom of its owner's deck.",Super Slam: SUP047 | Super Slam: SUP047-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP047.webp,images/SUP047.png,2,6,https://cards.fabtcg.com/card/tough-smashup-2/SUP047/
+SUP048,Tough Smashup,Revered Action - Attack,3,3,,,"When this defends, clash with the attacking hero. The winner creates a Toughness token. You may put your revealed card on the bottom of its owner's deck.",Super Slam: SUP048 | Super Slam: SUP048-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP048.webp,images/SUP048.png,3,5,https://cards.fabtcg.com/card/tough-smashup-3/SUP048/
+SUP049,Turn the Crowd Grateful,Revered Action - Attack,3,2,,,"When this attacks a Reviled hero, this gets +1.
+
+When this hits a Reviled hero, the crowd cheers you.",Super Slam: SUP049 | Super Slam: SUP049-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP049.webp,images/SUP049.png,1,7,https://cards.fabtcg.com/card/turn-the-crowd-grateful-1/SUP049/
+SUP050,Turn the Crowd Grateful,Revered Action - Attack,3,2,,,"When this attacks a Reviled hero, this gets +1.
+
+When this hits a Reviled hero, the crowd cheers you.",Super Slam: SUP050 | Super Slam: SUP050-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP050.webp,images/SUP050.png,2,6,https://cards.fabtcg.com/card/turn-the-crowd-grateful-2/SUP050/
+SUP051,Turn the Crowd Grateful,Revered Action - Attack,3,2,,,"When this attacks a Reviled hero, this gets +1.
+
+When this hits a Reviled hero, the crowd cheers you.",Super Slam: SUP051 | Super Slam: SUP051-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP051.webp,images/SUP051.png,3,5,https://cards.fabtcg.com/card/turn-the-crowd-grateful-3/SUP051/
+SUP052,Who's the Tough Guy?,Revered Action - Attack,2,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Toughness token.",Super Slam: SUP052 | Super Slam: SUP052-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP052.webp,images/SUP052.png,1,7,https://cards.fabtcg.com/card/whos-the-tough-guy-1/SUP052/
+SUP053,Who's the Tough Guy?,Revered Action - Attack,2,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Toughness token.",Super Slam: SUP053 | Super Slam: SUP053-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP053.webp,images/SUP053.png,2,6,https://cards.fabtcg.com/card/whos-the-tough-guy-2/SUP053/
+SUP054,Who's the Tough Guy?,Revered Action - Attack,2,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Toughness token.",Super Slam: SUP054 | Super Slam: SUP054-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP054.webp,images/SUP054.png,3,5,https://cards.fabtcg.com/card/whos-the-tough-guy-3/SUP054/
+SUP055,Cheers!,Revered Action - Aura,0,3,,,"Go again
+
+When this enters or leaves the arena, the crowd cheers you.
+
+At the start of your turn, destroy this.",Super Slam: SUP055 | Super Slam: SUP055-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP055.webp,images/SUP055.png,3,,https://cards.fabtcg.com/card/cheers-3/SUP055/
+SUP056,Heroic Grit,Revered Action,0,2,,,"Your next attack this turn gets ""This gets +1 for each Toughness token you control.""
+
+Create a Toughness token.
+
+Go again",Super Slam: SUP056 | Super Slam: SUP056-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP056.webp,images/SUP056.png,2,,https://cards.fabtcg.com/card/heroic-grit-2/SUP056/
+SUP057,Heroic Pose,Revered Action,1,2,,,"Your next attack this turn gets +3.
+
+The crowd cheers you.
+
+Go again",GEM - Pack 3: GEM091 | GEM - Pack 3: GEM091-RF | Super Slam: SUP057 | Super Slam: SUP057-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP057.webp,images/SUP057.png,1,,https://cards.fabtcg.com/card/heroic-pose-1/SUP057/
+SUP058,Heroic Pose,Revered Action,1,2,,,"Your next attack this turn gets +2.
+
+The crowd cheers you.
+
+Go again",Super Slam: SUP058 | Super Slam: SUP058-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP058.webp,images/SUP058.png,2,,https://cards.fabtcg.com/card/heroic-pose-2/SUP058/
+SUP059,Heroic Pose,Revered Action,1,2,,,"Your next attack this turn gets +1.
+
+The crowd cheers you.
+
+Go again",Super Slam: SUP059 | Super Slam: SUP059-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP059.webp,images/SUP059.png,3,,https://cards.fabtcg.com/card/heroic-pose-3/SUP059/
+SUP060,Humble Entrance,Revered Action,0,2,,,"Create 3 Toughness tokens.
+
+Go again",GEM - Pack 3: GEM092 | GEM - Pack 3: GEM092-RF | Super Slam: SUP060 | Super Slam: SUP060-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP060.webp,images/SUP060.png,3,,https://cards.fabtcg.com/card/humble-entrance-3/SUP060/
+SUP061,Darling of the Crowd,Revered Block,,3,,,"While this is defending, if you've been cheered this turn, it gets +1.",Super Slam: SUP061 | Super Slam: SUP061-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP061.webp,images/SUP061.png,2,,https://cards.fabtcg.com/card/darling-of-the-crowd-2/SUP061/
+SUP062,Not So Mighty,Revered Block,,2,,,"When this defends a Reviled hero's attack, destroy a Might token they control. If you do, create a Toughness token.",Super Slam: SUP062 | Super Slam: SUP062-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP062.webp,images/SUP062.png,3,,https://cards.fabtcg.com/card/not-so-mighty-3/SUP062/
+SUP063,"Kayo, Underhanded Cheat",Reviled Brute Hero,,,40,4,"You start the game with 1 weapon zone.
+
+Instant — , : Target attack action card you control has 6 base .
+
+Whenever the crowd boos you, create a Vigor token.",Calling - Super Slam: HER148-RF | Super Slam: SUP063 | Super Slam: SUP063-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP063.webp,images/SUP063.png,,,https://cards.fabtcg.com/card/kayo-underhanded-cheat/SUP063/
+SUP064,"Kayo, Strong-arm",Reviled Brute Hero - Young,,,20,4,"You start the game with 1 weapon zone.
+
+Instant — , : Target attack action card you control has 6 base .
+
+Whenever the crowd boos you, create a Vigor token.",Super Slam: SUP064 | Super Slam: SUP064-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP064.webp,images/SUP064.png,,,https://cards.fabtcg.com/card/kayo-strong-arm/SUP064/
+SUP065,Laughing Knee-Slappers,Reviled Brute Equipment - Legs,,1,,,"If you control a Might and a Vigor token, this gets +2.
+
+Blade Break",Super Slam: SUP065 | Super Slam: SUP065-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP065.webp,images/SUP065.png,,,https://cards.fabtcg.com/card/laughing-knee-slappers/SUP065/
+SUP066,Outside Interference,Reviled Brute Action - Attack,3,0,,,Instant — Discard this: You may reveal a Reviled attack action card from your inventory and put it into your hand.,Super Slam: SUP066 | Super Slam: SUP066-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP066.webp,images/SUP066.png,3,6,https://cards.fabtcg.com/card/outside-interference-3/SUP066/
+SUP067,Big Bully,Reviled Brute Action - Attack,2,3,,,"When this attacks a hero, if you have more  than them, the crowd boos you.
+
+If you've been booed this turn, this card's base  is doubled.",Super Slam: SUP067 | Super Slam: SUP067-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP067.webp,images/SUP067.png,1,4,https://cards.fabtcg.com/card/big-bully-1/SUP067/
+SUP068,Cheater's Charm,Reviled Brute Instant,0,,,,"Choose any number;
+
+Steal a Confidence or Toughness token.
+
+The crowd boos you.
+
+If you control an attack with 6 or more , deal 2 damage to target hero unless they discard a card.",World Premiere - Super Slam: FAB372-MV | Super Slam: SUP068,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP068.webp,images/SUP068.png,2,,https://cards.fabtcg.com/card/cheaters-charm-2/SUP068/
+SUP069,Steal Victory,Reviled Brute Block,,3,,,"When this defends, steal an aura token the attacking hero controls.",GEM - Pack 3: GEM087 | GEM - Pack 3: GEM087-RF | Super Slam: SUP069 | Super Slam: SUP069-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP069.webp,images/SUP069.png,3,,https://cards.fabtcg.com/card/steal-victory-3/SUP069/
+SUP070,Offensive Behavior,Reviled Brute Action - Attack,0,3,,,"If you control a Might or Vigor token, this gets +1.
+
+When this hits a hero, create a Might and a Vigor token.",Pre-release - Super Slam: LGS420-CF | Super Slam: SUP070 | Super Slam: SUP070-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP070.webp,images/SUP070.png,3,2,https://cards.fabtcg.com/card/offensive-behavior-3/SUP070/
+SUP071,"Lyath Goldmane, Vile Savant",Reviled Guardian Hero,,,40,5,"The base  and  of cards you control are halved, rounded up.
+
+Instant — , : The crowd boos you. Defending action cards you control get +1 this turn.
+
+Whenever the crowd boos you, create a Might token.",Calling - Super Slam: HER149-RF | Super Slam: SUP071 | Super Slam: SUP071-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP071.webp,images/SUP071.png,,,https://cards.fabtcg.com/card/lyath-goldmane-vile-savant/SUP071/
+SUP072,Lyath Goldmane,Reviled Guardian Hero - Young,,,20,5,"The base  and  of cards you control are halved, rounded up.
+
+Instant — , : The crowd boos you. Defending action cards you control get +1 this turn.
+
+Whenever the crowd boos you, create a Might token.",Super Slam: SUP072 | Super Slam: SUP072-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP072.webp,images/SUP072.png,,,https://cards.fabtcg.com/card/lyath-goldmane/SUP072/
+SUP073,Strong Stomach for Adversity,Reviled Guardian Equipment - Chest,,1,,,"If you control a Confidence and a Might token, this gets +2.
+
+Blade Break",Super Slam: SUP073 | Super Slam: SUP073-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP073.webp,images/SUP073.png,,,https://cards.fabtcg.com/card/strong-stomach-for-adversity/SUP073/
+SUP074,Leave Them Hanging,Reviled Guardian Instant - Aura,3,3,,,"Suspense
+
+When this enters the arena, intimidate target hero.
+
+When this leaves the arena, your next attack this turn gets +4.",Super Slam: SUP074 | Super Slam: SUP074-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP074.webp,images/SUP074.png,1,,https://cards.fabtcg.com/card/leave-them-hanging-1/SUP074/
+SUP075,Two Steps Ahead,Reviled Guardian Action - Aura,0,3,,,"At the start of your turn, destroy this, then create a Confidence and 3 Might tokens.",Super Slam: SUP075 | Super Slam: SUP075-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP075.webp,images/SUP075.png,3,,https://cards.fabtcg.com/card/two-steps-ahead-3/SUP075/
+SUP076,Liar's Charm,Reviled Guardian Instant,0,,,,"Choose any number;
+
+Steal a Toughness or Vigor token.
+
+The crowd boos you.
+
+Target hero loses and can't gain abilities this action phase unless they discard a card.",World Premiere - Super Slam: FAB373-MV | Super Slam: SUP076,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP076.webp,images/SUP076.png,2,,https://cards.fabtcg.com/card/liars-charm-2/SUP076/
+SUP077,Truth or Trickery,Reviled Guardian Block,,3,,,"When this defends, you may look at the top card of your deck and choose a color. If you do, the attacking hero guesses if that card is the chosen color, then they look at it. If they guessed wrong, they discard a card.",Super Slam: SUP077 | Super Slam: SUP077-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP077.webp,images/SUP077.png,2,,https://cards.fabtcg.com/card/truth-or-trickery-2/SUP077/
+SUP078,Spew Obscenities,Reviled Guardian Action - Attack,0,3,,,"If you control a Confidence or Might token, this gets +1.
+
+When this hits a hero, create a Confidence and a Might token.",Pre-release - Super Slam: LGS421-CF | Super Slam: SUP078 | Super Slam: SUP078-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP078.webp,images/SUP078.png,2,3,https://cards.fabtcg.com/card/spew-obscenities-2/SUP078/
+SUP079,Horns of the Despised,Reviled Equipment - Head,,1,,,"When this defends, the crowd boos you.
+
+Blade Break",Super Slam: SUP079 | Super Slam: SUP079-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP079.webp,images/SUP079.png,,,https://cards.fabtcg.com/card/horns-of-the-despised/SUP079/
+SUP080,Mightybone Knuckles,Reviled Equipment - Arms,,1,,,"Action — , destroy this: Create 3 Might tokens. Activate this only if you have more  than each other hero. Go again
+
+Blade Break",Super Slam: SUP080 | Super Slam: SUP080-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP080.webp,images/SUP080.png,,,https://cards.fabtcg.com/card/mightybone-knuckles/SUP080/
+SUP081,Bully Tactics,Reviled Action - Attack,0,3,,,"When this attacks a hero, you may pay up to . Intimidate them that many times.",Calling - Super Slam: FAB380-CF | Super Slam: SUP081 | Super Slam: SUP081-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP081.webp,images/SUP081.png,1,3,https://cards.fabtcg.com/card/bully-tactics-1/SUP081/
+SUP082,Fix the Match,Reviled Action - Attack,0,2,,,"When this attacks, search your deck for a card, then shuffle and put that card on top.
+
+Whenever a card defends this, clash with the defending hero. The winner creates a Might token.",Super Slam: SUP082 | Super Slam: SUP082-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP082.webp,images/SUP082.png,2,3,https://cards.fabtcg.com/card/fix-the-match-2/SUP082/
+SUP083,"Battered, Beaten, and Broken",Reviled Action - Attack,0,3,,,"When this attacks a hero, intimidate them.
+
+If you control 3 or more auras, this gets +3 and ""When this hits a hero, destroy an**** intimidated card they own.""",Super Slam: SUP083 | Super Slam: SUP083-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP083.webp,images/SUP083.png,2,1,https://cards.fabtcg.com/card/battered-beaten-and-broken-2/SUP083/
+SUP084,Escalate Violence,Reviled Action - Attack,1,3,,,"When this attacks, if you control a Might token, create 3 more.",Super Slam: SUP084 | Super Slam: SUP084-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP084.webp,images/SUP084.png,3,3,https://cards.fabtcg.com/card/escalate-violence-3/SUP084/
+SUP085,Gang Robbery,Reviled Action - Attack,0,3,,,"When this attacks a hero, steal an aura token they control.
+
+If you control 3 or more auras, this gets +3.",Super Slam: SUP085 | Super Slam: SUP085-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP085.webp,images/SUP085.png,2,1,https://cards.fabtcg.com/card/gang-robbery-2/SUP085/
+SUP086,Tear Down the Idols,Reviled Action - Attack,3,3,,,"When this attacks a Revered hero, intimidate them.
+
+When this hits a Revered hero, they discard a card.",Super Slam: SUP086 | Super Slam: SUP086-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP086.webp,images/SUP086.png,1,7,https://cards.fabtcg.com/card/tear-down-the-idols-1/SUP086/
+SUP087,The Old Switcheroo,Reviled Action - Attack,0,3,,,"Instant — Discard this: The next time you would clash with target hero this turn, instead you reveal the top card of their deck and they reveal the top card of your deck. If you win the clash, they discard a card.",Super Slam: SUP087 | Super Slam: SUP087-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP087.webp,images/SUP087.png,3,2,https://cards.fabtcg.com/card/the-old-switcheroo-3/SUP087/
+SUP088,Rip Up Their Virtues,Reviled Instant,0,,,,Destroy up to 3 Toughness tokens. Create a Might token for each token destroyed this way.,Super Slam: SUP088 | Super Slam: SUP088-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP088.webp,images/SUP088.png,3,,https://cards.fabtcg.com/card/rip-up-their-virtues-3/SUP088/
+SUP089,Fight Dirty,Reviled Action - Attack,3,2,,,"If this is defended by a Revered card, this gets +1.
+
+When this hits a Revered hero, destroy the top card of their deck.",Super Slam: SUP089 | Super Slam: SUP089-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP089.webp,images/SUP089.png,1,7,https://cards.fabtcg.com/card/fight-dirty-1/SUP089/
+SUP090,Mocking Blow,Reviled Action - Attack,0,3,,,"When this attacks a hero, if you have more  than them, the crowd boos you.
+
+If you've been booed this turn, this gets +4.",Calling - Super Slam: FAB381-RF | Super Slam: SUP090 | Super Slam: SUP090-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP090.webp,images/SUP090.png,1,1,https://cards.fabtcg.com/card/mocking-blow-1/SUP090/
+SUP091,Mocking Blow,Reviled Action - Attack,0,3,,,"When this attacks a hero, if you have more  than them, the crowd boos you.
+
+If you've been booed this turn, this gets +3.",Calling - Super Slam: FAB382-RF | Super Slam: SUP091 | Super Slam: SUP091-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP091.webp,images/SUP091.png,2,1,https://cards.fabtcg.com/card/mocking-blow-2/SUP091/
+SUP092,Mocking Blow,Reviled Action - Attack,0,3,,,"When this attacks a hero, if you have more  than them, the crowd boos you.
+
+If you've been booed this turn, this gets +2.",Calling - Super Slam: FAB383-RF | Super Slam: SUP092 | Super Slam: SUP092-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP092.webp,images/SUP092.png,3,1,https://cards.fabtcg.com/card/mocking-blow-3/SUP092/
+SUP093,Overturn the Results,Reviled Action - Attack,3,3,,,"If you would fail to win a clash revealing this, instead you win the clash and the crowd boos you.",GEM - Pack 3: GEM094 | GEM - Pack 3: GEM094-RF | Super Slam: SUP093 | Super Slam: SUP093-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP093.webp,images/SUP093.png,3,5,https://cards.fabtcg.com/card/overturn-the-results-3/SUP093/
+SUP094,Cheap Shot,Reviled Action,0,2,,,"If you've been booed this turn, you may play this as though it were an instant.
+
+Deal 2 damage to target hero unless they discard a card.",Super Slam: SUP094 | Super Slam: SUP094-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP094.webp,images/SUP094.png,2,,https://cards.fabtcg.com/card/cheap-shot-2/SUP094/
+SUP095,Sadistic Scowl,Reviled Action,3,2,,,"Your next attack this turn gets +5.
+
+Intimidate target hero.
+
+Go again",Super Slam: SUP095 | Super Slam: SUP095-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP095.webp,images/SUP095.png,1,,https://cards.fabtcg.com/card/sadistic-scowl-1/SUP095/
+SUP096,Arrogant Showboating,Reviled Instant,0,,,,Create a Might token for each defending card controlled by an opponent on the combat chain.,Super Slam: SUP096 | Super Slam: SUP096-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP096.webp,images/SUP096.png,3,,https://cards.fabtcg.com/card/arrogant-showboating-3/SUP096/
+SUP097,Concealed Object,Reviled Instant - Item,0,,,,"When this enters the arena, the crowd boos you.
+
+Instant — : Target attack gets +1.
+
+At the beginning of your end phase, destroy this.",Super Slam: SUP097 | Super Slam: SUP097-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP097.webp,images/SUP097.png,3,,https://cards.fabtcg.com/card/concealed-object-3/SUP097/
+SUP098,Bask in Your Own Greatness,Reviled Action - Attack,0,2,,,"When this attacks, you may pay up to . Create that many Might tokens.",Battle Hardened - Super Slam: FAB387-RF | Super Slam: SUP098 | Super Slam: SUP098-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP098.webp,images/SUP098.png,1,4,https://cards.fabtcg.com/card/bask-in-your-own-greatness-1/SUP098/
+SUP099,Bask in Your Own Greatness,Reviled Action - Attack,0,2,,,"When this attacks, you may pay up to . Create that many Might tokens.",Battle Hardened - Super Slam: FAB388-RF | Super Slam: SUP099 | Super Slam: SUP099-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP099.webp,images/SUP099.png,2,3,https://cards.fabtcg.com/card/bask-in-your-own-greatness-2/SUP099/
+SUP100,Bask in Your Own Greatness,Reviled Action - Attack,0,2,,,"When this attacks, you may pay up to . Create that many Might tokens.",Battle Hardened - Super Slam: FAB389-RF | Super Slam: SUP100 | Super Slam: SUP100-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP100.webp,images/SUP100.png,3,2,https://cards.fabtcg.com/card/bask-in-your-own-greatness-3/SUP100/
+SUP101,Clench the Upper Hand,Reviled Action - Attack,0,2,,,"When this attacks or defends, if you have more  than each other hero, the crowd boos you.",Super Slam: SUP101 | Super Slam: SUP101-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP101.webp,images/SUP101.png,1,4,https://cards.fabtcg.com/card/clench-the-upper-hand-1/SUP101/
+SUP102,Clench the Upper Hand,Reviled Action - Attack,0,2,,,"When this attacks or defends, if you have more  than each other hero, the crowd boos you.",Super Slam: SUP102 | Super Slam: SUP102-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP102.webp,images/SUP102.png,2,3,https://cards.fabtcg.com/card/clench-the-upper-hand-2/SUP102/
+SUP103,Clench the Upper Hand,Reviled Action - Attack,0,2,,,"When this attacks or defends, if you have more  than each other hero, the crowd boos you.",Super Slam: SUP103 | Super Slam: SUP103-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP103.webp,images/SUP103.png,3,2,https://cards.fabtcg.com/card/clench-the-upper-hand-3/SUP103/
+SUP104,Goon Battery,Reviled Action - Attack,0,3,,,"If you control 3 or more auras, this gets +3 and ""When this hits a hero,  them.""",Super Slam: SUP104 | Super Slam: SUP104-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP104.webp,images/SUP104.png,3,1,https://cards.fabtcg.com/card/goon-battery-3/SUP104/
+SUP105,Goon Beatdown,Reviled Action - Attack,0,3,,,"If you control 3 or more auras, this gets +3 and ""When this hits a hero, the crowd boos you.""",Super Slam: SUP105 | Super Slam: SUP105-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP105.webp,images/SUP105.png,3,1,https://cards.fabtcg.com/card/goon-beatdown-3/SUP105/
+SUP106,Goon Tactics,Reviled Action - Attack,0,3,,,"If you control 3 or more auras, this gets +3 and ""When this hits a hero, destroy the top card of their deck.""",Super Slam: SUP106 | Super Slam: SUP106-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP106.webp,images/SUP106.png,3,1,https://cards.fabtcg.com/card/goon-tactics-3/SUP106/
+SUP107,Instill Fear,Reviled Action - Attack,0,3,,,"When this attacks a hero, intimidate them.",Super Slam: SUP107 | Super Slam: SUP107-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP107.webp,images/SUP107.png,1,3,https://cards.fabtcg.com/card/instill-fear-1/SUP107/
+SUP108,Instill Fear,Reviled Action - Attack,0,3,,,"When this attacks a hero, intimidate them.",Super Slam: SUP108 | Super Slam: SUP108-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP108.webp,images/SUP108.png,2,2,https://cards.fabtcg.com/card/instill-fear-2/SUP108/
+SUP109,Instill Fear,Reviled Action - Attack,0,3,,,"When this attacks a hero, intimidate them.",Super Slam: SUP109 | Super Slam: SUP109-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP109.webp,images/SUP109.png,3,1,https://cards.fabtcg.com/card/instill-fear-3/SUP109/
+SUP110,Low Blow,Reviled Action - Attack,1,3,,,"If you've been booed this turn, this gets +3.",GEM - Pack 3: GEM093 | GEM - Pack 3: GEM093-RF | Super Slam: SUP110 | Super Slam: SUP110-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP110.webp,images/SUP110.png,1,3,https://cards.fabtcg.com/card/low-blow-1/SUP110/
+SUP111,Take That!,Reviled Action - Attack,0,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Might token.",GEM - Pack 3: GEM095 | GEM - Pack 3: GEM095-RF | Super Slam: SUP111 | Super Slam: SUP111-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP111.webp,images/SUP111.png,1,5,https://cards.fabtcg.com/card/take-that-1/SUP111/
+SUP112,Take That!,Reviled Action - Attack,0,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Might token.",Super Slam: SUP112 | Super Slam: SUP112-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP112.webp,images/SUP112.png,2,4,https://cards.fabtcg.com/card/take-that-2/SUP112/
+SUP113,Take That!,Reviled Action - Attack,0,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Might token.",Super Slam: SUP113 | Super Slam: SUP113-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP113.webp,images/SUP113.png,3,3,https://cards.fabtcg.com/card/take-that-3/SUP113/
+SUP114,Turn the Crowd Hateful,Reviled Action - Attack,3,2,,,"When this attacks a Revered hero, this gets +3.
+
+When this hits a Revered hero, the crowd boos you.",Super Slam: SUP114 | Super Slam: SUP114-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP114.webp,images/SUP114.png,1,5,https://cards.fabtcg.com/card/turn-the-crowd-hateful-1/SUP114/
+SUP115,Turn the Crowd Hateful,Reviled Action - Attack,3,2,,,"When this attacks a Revered hero, this gets +3.
+
+When this hits a Revered hero, the crowd boos you.",Super Slam: SUP115 | Super Slam: SUP115-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP115.webp,images/SUP115.png,2,4,https://cards.fabtcg.com/card/turn-the-crowd-hateful-2/SUP115/
+SUP116,Turn the Crowd Hateful,Reviled Action - Attack,3,2,,,"When this attacks a Revered hero, this gets +3.
+
+When this hits a Revered hero, the crowd boos you.",Super Slam: SUP116 | Super Slam: SUP116-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP116.webp,images/SUP116.png,3,3,https://cards.fabtcg.com/card/turn-the-crowd-hateful-3/SUP116/
+SUP117,Booze!,Reviled Action - Aura,0,3,,,"Go again
+
+When this enters or leaves the arena, the crowd boos you.
+
+At the start of your turn, destroy this.",Super Slam: SUP117 | Super Slam: SUP117-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP117.webp,images/SUP117.png,3,,https://cards.fabtcg.com/card/booze-3/SUP117/
+SUP118,Cruel Ambition,Reviled Action,0,2,,,"Create 3 Might tokens.
+
+Go again",GEM - Pack 3: GEM096 | GEM - Pack 3: GEM096-RF | Super Slam: SUP118 | Super Slam: SUP118-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP118.webp,images/SUP118.png,1,,https://cards.fabtcg.com/card/cruel-ambition-1/SUP118/
+SUP119,Revolting Gesture,Reviled Action,1,2,,,"Your next attack this turn gets +3.
+
+Create a Might token.
+
+Go again",Super Slam: SUP119 | Super Slam: SUP119-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP119.webp,images/SUP119.png,1,,https://cards.fabtcg.com/card/revolting-gesture-1/SUP119/
+SUP120,Villainous Pose,Reviled Action,2,2,,,"Your next attack this turn gets +4.
+
+The crowd boos you.
+
+Go again",GEM - Pack 3: GEM097 | GEM - Pack 3: GEM097-RF | Super Slam: SUP120 | Super Slam: SUP120-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP120.webp,images/SUP120.png,1,,https://cards.fabtcg.com/card/villainous-pose-1/SUP120/
+SUP121,Villainous Pose,Reviled Action,2,2,,,"Your next attack this turn gets +3.
+
+The crowd boos you.
+
+Go again",Super Slam: SUP121 | Super Slam: SUP121-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP121.webp,images/SUP121.png,2,,https://cards.fabtcg.com/card/villainous-pose-2/SUP121/
+SUP122,Villainous Pose,Reviled Action,2,2,,,"Your next attack this turn gets +2.
+
+The crowd boos you.
+
+Go again",Super Slam: SUP122 | Super Slam: SUP122-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP122.webp,images/SUP122.png,3,,https://cards.fabtcg.com/card/villainous-pose-3/SUP122/
+SUP123,Disdainful Delight,Reviled Block,,3,,,"While this is defending, if you've been booed this turn, this gets +1.",Super Slam: SUP123 | Super Slam: SUP123-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP123.webp,images/SUP123.png,2,,https://cards.fabtcg.com/card/disdainful-delight-2/SUP123/
+SUP124,Not So Tuff,Reviled Block,,2,,,"When this defends a Revered hero's attack, destroy a Toughness token they control. If you do, create a Might token.",Super Slam: SUP124 | Super Slam: SUP124-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP124.webp,images/SUP124.png,3,,https://cards.fabtcg.com/card/not-so-tuff-3/SUP124/
+SUP125-CF,Gauntlets of Tyrannical Rex,Brute Equipment - Arms,,2,,,"Action — , : Your next attack this turn gets +1. Activate this only if there is a card with 6 or more  in your pitch zone. Go again
+
+Temper",Super Slam: SUP125-CF | Super Slam: SUP125-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP125-CF.webp,images/SUP125-CF.png,,,https://cards.fabtcg.com/card/gauntlets-of-tyrannical-rex/SUP125-CF/
+SUP126,Overbearing Presence,Brute Equipment - Chest,,1,,,"Action — , destroy this: Create 3 Vigor tokens. Activate this only if there is a card with 6 or more  in your pitch zone. Go again
+
+Blade Break",Super Slam: SUP126 | Super Slam: SUP126-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP126.webp,images/SUP126.png,,,https://cards.fabtcg.com/card/overbearing-presence/SUP126/
+SUP127,Reckless Stampede,Brute Action - Attack,2,0,,,"Whenever a card defends this, clash with the defending hero. The winner deals 1 damage to the other hero. Each hero may put their revealed card on the bottom of its owner's deck.",Super Slam: SUP127 | Super Slam: SUP127-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP127.webp,images/SUP127.png,1,7,https://cards.fabtcg.com/card/reckless-stampede-1/SUP127/
+SUP128,Show of Strength,Brute Action - Attack,2,3,,,This gets -1 for each card with 6 or more  defending it.,Super Slam: SUP128 | Super Slam: SUP128-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP128.webp,images/SUP128.png,1,8,https://cards.fabtcg.com/card/show-of-strength-1/SUP128/
+SUP129,Challenge the Alpha,Brute Action - Attack,3,3,,,"When this attacks a Brute hero, this gets +2.
+
+When this hits a Brute hero, they discard a card. If it has 6 or more , you lose 2.",Super Slam: SUP129 | Super Slam: SUP129-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP129.webp,images/SUP129.png,2,6,https://cards.fabtcg.com/card/challenge-the-alpha-2/SUP129/
+SUP130,Disturb the Peace,Brute Action - Attack,2,3,,,"This can't be defended by Guardian auras.
+
+When this hits a Guardian hero, destroy an aura they control.",Super Slam: SUP130 | Super Slam: SUP130-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP130.webp,images/SUP130.png,1,6,https://cards.fabtcg.com/card/disturb-the-peace-1/SUP130/
+SUP131,Energetic Impact,Brute Action - Attack,3,3,,,"When this defends together with a card with 6 or more , create a Vigor token.",GEM - Pack 3: GEM098 | GEM - Pack 3: GEM098-RF | Super Slam: SUP131 | Super Slam: SUP131-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP131.webp,images/SUP131.png,3,5,https://cards.fabtcg.com/card/energetic-impact-3/SUP131/
+SUP132,Smashing Ground,Brute Action - Attack,3,3,,,"If this has 6 or more , it gets ""When this hits a hero, destroy a card in their arsenal.""",GEM - Pack 3: GEM100 | GEM - Pack 3: GEM100-RF | Super Slam: SUP132 | Super Slam: SUP132-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP132.webp,images/SUP132.png,3,5,https://cards.fabtcg.com/card/smashing-ground-3/SUP132/
+SUP133,Smash with Big Rock,Brute Action - Attack,2,0,,,Cards defending this can't gain .,Super Slam: SUP133 | Super Slam: SUP133-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP133.webp,images/SUP133.png,2,6,https://cards.fabtcg.com/card/smash-with-big-rock-2/SUP133/
+SUP134,Song of Sinew,Brute Action,0,2,,,"Reveal the top 4 cards of your deck. Your next attack this turn gets +X, where X is the number of cards with 6 or more  revealed this way. Put them back in any order.
+
+Go again",Super Slam: SUP134 | Super Slam: SUP134-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP134.webp,images/SUP134.png,2,,https://cards.fabtcg.com/card/song-of-sinew-2/SUP134/
+SUP135,Strongest Survive,Brute Action - Attack,3,3,,,"When this hits a hero, they discard a card unless they reveal a card from their hand with  greater than the damage dealt this way.","Armory Deck - Rhinar, Reckless Rampage: ARR014 | Super Slam: SUP135 | Super Slam: SUP135-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP135.webp,images/SUP135.png,1,7,https://cards.fabtcg.com/card/strongest-survive-1/SUP135/
+SUP136,Strongest Survive,Brute Action - Attack,3,3,,,"When this hits a hero, they discard a card unless they reveal a card from their hand with  greater than the damage dealt this way.",Super Slam: SUP136 | Super Slam: SUP136-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP136.webp,images/SUP136.png,2,6,https://cards.fabtcg.com/card/strongest-survive-2/SUP136/
+SUP137,Strongest Survive,Brute Action - Attack,3,3,,,"When this hits a hero, they discard a card unless they reveal a card from their hand with  greater than the damage dealt this way.",Super Slam: SUP137 | Super Slam: SUP137-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP137.webp,images/SUP137.png,3,5,https://cards.fabtcg.com/card/strongest-survive-3/SUP137/
+SUP138,Vigorous Roar,Brute Action,0,2,,,"Your next attack this turn gets +3.
+
+If there is a card with 6 or more  in your pitch zone, create a Vigor token.
+
+Go again",Super Slam: SUP138 | Super Slam: SUP138-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP138.webp,images/SUP138.png,1,,https://cards.fabtcg.com/card/vigorous-roar-1/SUP138/
+SUP139,Visit the Boneyard,Brute Instant,0,,,,"Put a card with 6 or more  from your graveyard on top of your deck.
+
+Create a Vigor token.",Super Slam: SUP139 | Super Slam: SUP139-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP139.webp,images/SUP139.png,3,,https://cards.fabtcg.com/card/visit-the-boneyard-3/SUP139/
+SUP140,Asking for Trouble,Brute Block,,4,,,"When this defends, create a Vigor token under the attacking hero's control.",Super Slam: SUP140 | Super Slam: SUP140-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP140.webp,images/SUP140.png,2,,https://cards.fabtcg.com/card/asking-for-trouble-2/SUP140/
+SUP141,Bash Guardian,Brute Action - Attack,2,2,,,"If this is defended by a Guardian card, this gets +1.
+
+When this hits a Guardian hero, destroy an aura token they control.",Super Slam: SUP141 | Super Slam: SUP141-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP141.webp,images/SUP141.png,1,6,https://cards.fabtcg.com/card/bash-guardian-1/SUP141/
+SUP142,Familiar Stench,Brute Action - Attack,2,2,,,"When 1 or more Brute cards defend this, create a Vigor token.",Super Slam: SUP142 | Super Slam: SUP142-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP142.webp,images/SUP142.png,1,6,https://cards.fabtcg.com/card/familiar-stench-1/SUP142/
+SUP143,Buckwild,Brute Action - Attack,3,2,,,"If there is a card with 6 or more  in your pitch zone, this gets go again.",GEM - Pack 3: GEM101 | GEM - Pack 3: GEM101-RF | Super Slam: SUP143 | Super Slam: SUP143-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP143.webp,images/SUP143.png,1,7,https://cards.fabtcg.com/card/buckwild-1/SUP143/
+SUP144,Buckwild,Brute Action - Attack,3,2,,,"If there is a card with 6 or more  in your pitch zone, this gets go again.","Armory Deck - Rhinar, Reckless Rampage: ARR019 | Super Slam: SUP144 | Super Slam: SUP144-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP144.webp,images/SUP144.png,2,6,https://cards.fabtcg.com/card/buckwild-2/SUP144/
+SUP145,Buckwild,Brute Action - Attack,3,2,,,"If there is a card with 6 or more  in your pitch zone, this gets go again.",Super Slam: SUP145 | Super Slam: SUP145-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP145.webp,images/SUP145.png,3,5,https://cards.fabtcg.com/card/buckwild-3/SUP145/
+SUP146,Flex Speed,Brute Action - Attack,2,3,,,"If this has 6 or more , it gets go again.",Super Slam: SUP146 | Super Slam: SUP146-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP146.webp,images/SUP146.png,1,5,https://cards.fabtcg.com/card/flex-speed-1/SUP146/
+SUP147,Flex Speed,Brute Action - Attack,2,3,,,"If this has 6 or more , it gets go again.",Super Slam: SUP147 | Super Slam: SUP147-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP147.webp,images/SUP147.png,2,4,https://cards.fabtcg.com/card/flex-speed-2/SUP147/
+SUP148,Flex Speed,Brute Action - Attack,2,3,,,"If this has 6 or more , it gets go again.",Super Slam: SUP148 | Super Slam: SUP148-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP148.webp,images/SUP148.png,3,3,https://cards.fabtcg.com/card/flex-speed-3/SUP148/
+SUP149,Flex Strength,Brute Action - Attack,2,3,,,"If this has 6 or more , it gets +3.",Super Slam: SUP149 | Super Slam: SUP149-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP149.webp,images/SUP149.png,1,4,https://cards.fabtcg.com/card/flex-strength-1/SUP149/
+SUP150,Flex Strength,Brute Action - Attack,2,3,,,"If this has 6 or more , it gets +3.",Super Slam: SUP150 | Super Slam: SUP150-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP150.webp,images/SUP150.png,2,3,https://cards.fabtcg.com/card/flex-strength-2/SUP150/
+SUP151,Flex Strength,Brute Action - Attack,2,3,,,"If this has 6 or more , it gets +3.",GEM - Pack 3: GEM099 | GEM - Pack 3: GEM099-RF | Super Slam: SUP151 | Super Slam: SUP151-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP151.webp,images/SUP151.png,3,2,https://cards.fabtcg.com/card/flex-strength-3/SUP151/
+SUP152,Give 'Em a Piece of Your Mind,Brute Action - Attack,2,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Vigor token.",Super Slam: SUP152 | Super Slam: SUP152-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP152.webp,images/SUP152.png,1,7,https://cards.fabtcg.com/card/give-em-a-piece-of-your-mind-1/SUP152/
+SUP153,Give 'Em a Piece of Your Mind,Brute Action - Attack,2,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Vigor token.",Super Slam: SUP153 | Super Slam: SUP153-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP153.webp,images/SUP153.png,2,6,https://cards.fabtcg.com/card/give-em-a-piece-of-your-mind-2/SUP153/
+SUP154,Give 'Em a Piece of Your Mind,Brute Action - Attack,2,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Vigor token.",Super Slam: SUP154 | Super Slam: SUP154-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP154.webp,images/SUP154.png,3,5,https://cards.fabtcg.com/card/give-em-a-piece-of-your-mind-3/SUP154/
+SUP155,High Pitched Howl,Brute Action - Attack,2,3,,,"When this attacks, if there is a card with 6 or more  in your pitch zone, create a Vigor token.",Super Slam: SUP155 | Super Slam: SUP155-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP155.webp,images/SUP155.png,1,6,https://cards.fabtcg.com/card/high-pitched-howl-1/SUP155/
+SUP156,High Pitched Howl,Brute Action - Attack,2,3,,,"When this attacks, if there is a card with 6 or more  in your pitch zone, create a Vigor token.",Super Slam: SUP156 | Super Slam: SUP156-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP156.webp,images/SUP156.png,2,5,https://cards.fabtcg.com/card/high-pitched-howl-2/SUP156/
+SUP157,High Pitched Howl,Brute Action - Attack,2,3,,,"When this attacks, if there is a card with 6 or more  in your pitch zone, create a Vigor token.",Super Slam: SUP157 | Super Slam: SUP157-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP157.webp,images/SUP157.png,3,4,https://cards.fabtcg.com/card/high-pitched-howl-3/SUP157/
+SUP158,Rough Up,Brute Action - Attack,2,3,,,"If there is a card with 6 or more  in your pitch zone, this gets +1.",Super Slam: SUP158 | Super Slam: SUP158-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP158.webp,images/SUP158.png,1,6,https://cards.fabtcg.com/card/rough-up-1/SUP158/
+SUP159,Rough Up,Brute Action - Attack,2,3,,,"If there is a card with 6 or more  in your pitch zone, this gets +1.",Super Slam: SUP159 | Super Slam: SUP159-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP159.webp,images/SUP159.png,2,5,https://cards.fabtcg.com/card/rough-up-2/SUP159/
+SUP160,Rough Up,Brute Action - Attack,2,3,,,"If there is a card with 6 or more  in your pitch zone, this gets +1.",Super Slam: SUP160 | Super Slam: SUP160-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP160.webp,images/SUP160.png,3,4,https://cards.fabtcg.com/card/rough-up-3/SUP160/
+SUP161,Unexpected Backhand,Brute Action - Attack,3,3,,,"When you win a clash revealing this, deal 1 damage to the other hero.",Super Slam: SUP161 | Super Slam: SUP161-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP161.webp,images/SUP161.png,1,7,https://cards.fabtcg.com/card/unexpected-backhand-1/SUP161/
+SUP162,Unexpected Backhand,Brute Action - Attack,3,3,,,"When you win a clash revealing this, deal 1 damage to the other hero.",Super Slam: SUP162 | Super Slam: SUP162-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP162.webp,images/SUP162.png,2,6,https://cards.fabtcg.com/card/unexpected-backhand-2/SUP162/
+SUP163,Unexpected Backhand,Brute Action - Attack,3,3,,,"When you win a clash revealing this, deal 1 damage to the other hero.",Super Slam: SUP163 | Super Slam: SUP163-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP163.webp,images/SUP163.png,3,5,https://cards.fabtcg.com/card/unexpected-backhand-3/SUP163/
+SUP164,Vigorous Smashup,Brute Action - Attack,3,3,,,"When this defends, clash with the attacking hero. The winner creates a Vigor token. You may put your revealed card on the bottom of its owner's deck.",Super Slam: SUP164 | Super Slam: SUP164-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP164.webp,images/SUP164.png,1,7,https://cards.fabtcg.com/card/vigorous-smashup-1/SUP164/
+SUP165,Vigorous Smashup,Brute Action - Attack,3,3,,,"When this defends, clash with the attacking hero. The winner creates a Vigor token. You may put your revealed card on the bottom of its owner's deck.",Super Slam: SUP165 | Super Slam: SUP165-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP165.webp,images/SUP165.png,2,6,https://cards.fabtcg.com/card/vigorous-smashup-2/SUP165/
+SUP166,Vigorous Smashup,Brute Action - Attack,3,3,,,"When this defends, clash with the attacking hero. The winner creates a Vigor token. You may put your revealed card on the bottom of its owner's deck.",Super Slam: SUP166 | Super Slam: SUP166-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP166.webp,images/SUP166.png,3,5,https://cards.fabtcg.com/card/vigorous-smashup-3/SUP166/
+SUP167,Bark Obscenities,Brute Action,0,2,,,"Your next attack that targets a Guardian hero this turn gets +4.
+
+Go again",Super Slam: SUP167 | Super Slam: SUP167-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP167.webp,images/SUP167.png,1,,https://cards.fabtcg.com/card/bark-obscenities-1/SUP167/
+SUP168-CF,Ironfist Revelation,Guardian Equipment - Arms,,2,,,"When this defends, you may turn a face-down card with crush in your arsenal face-up. If you do, put a +1 counter on it.
+
+Temper",Super Slam: SUP168-CF | Super Slam: SUP168-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP168-CF.webp,images/SUP168-CF.png,,,https://cards.fabtcg.com/card/ironfist-revelation/SUP168-CF/
+SUP169,Stand Strong,Guardian Equipment - Legs,,1,,,"Action — , destroy this: Create a Confidence token. Activate this only if you control an aura of suspense. Go again
+
+Blade Break",Super Slam: SUP169 | Super Slam: SUP169-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP169.webp,images/SUP169.png,,,https://cards.fabtcg.com/card/stand-strong/SUP169/
+SUP170,No Tall Tales,Guardian Action - Attack,0,3,,,"If this has  greater than its base, it gets +1.
+
+Tower - If this has 13 or more , it gets ""When this hits a hero, cards they own lose and can't get go again during their next action phase.""",Super Slam: SUP170 | Super Slam: SUP170-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP170.webp,images/SUP170.png,2,3,https://cards.fabtcg.com/card/no-tall-tales-2/SUP170/
+SUP171,In the Palm of Your Hand,Guardian Instant - Aura,2,3,,,"Suspense
+
+When this enters or leaves the arena, draw a card.",Super Slam: SUP171 | Super Slam: SUP171-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP171.webp,images/SUP171.png,1,,https://cards.fabtcg.com/card/in-the-palm-of-your-hand-1/SUP171/
+SUP172,Cut a Long Story Short,Guardian Action - Attack,0,3,,,"If this has  greater than its base, it gets +1.
+
+Tower - If this has 13 or more , it gets ""When this hits a hero, they discard their hand.""",Super Slam: SUP172 | Super Slam: SUP172-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP172.webp,images/SUP172.png,2,3,https://cards.fabtcg.com/card/cut-a-long-story-short-2/SUP172/
+SUP173,Cut Off at the Knees,Guardian Action - Attack,0,3,,,"If this has  greater than its base, it gets +1.
+
+Tower - If this has 13 or more , it gets ""When this hits a hero, destroy the top 3 cards of their deck.""",Super Slam: SUP173 | Super Slam: SUP173-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP173.webp,images/SUP173.png,2,3,https://cards.fabtcg.com/card/cut-off-at-the-knees-2/SUP173/
+SUP174,Cut the Small Talk,Guardian Action - Attack,0,3,,,"If this has  greater than its base, it gets +1.
+
+Tower - If this has 13 or more , it gets ""When this hits a hero, destroy all auras they control.""",Super Slam: SUP174 | Super Slam: SUP174-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP174.webp,images/SUP174.png,2,3,https://cards.fabtcg.com/card/cut-the-small-talk-2/SUP174/
+SUP175,Hungry for More,Guardian Instant - Aura,1,2,,,"Suspense
+
+When this leaves the arena, gain 3.",Super Slam: SUP175 | Super Slam: SUP175-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP175.webp,images/SUP175.png,1,,https://cards.fabtcg.com/card/hungry-for-more-1/SUP175/
+SUP176,Turn Heads,Guardian Instant - Aura,3,3,,,"Suspense
+
+When this leaves the arena,  target Brute hero. They don't  during their next end phase.",Super Slam: SUP176 | Super Slam: SUP176-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP176.webp,images/SUP176.png,3,,https://cards.fabtcg.com/card/turn-heads-3/SUP176/
+SUP177,Who Blinks First?,Guardian Instant - Aura,3,3,,,"Suspense
+
+When this leaves the arena, you may destroy an aura permanent that a Guardian hero controls.",Super Slam: SUP177 | Super Slam: SUP177-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP177.webp,images/SUP177.png,3,,https://cards.fabtcg.com/card/who-blinks-first-3/SUP177/
+SUP178,Full of Bravado,Guardian Action - Attack,3,2,,,"When this attacks or defends, if you control an aura of suspense, create a Confidence token.",Super Slam: SUP178 | Super Slam: SUP178-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP178.webp,images/SUP178.png,1,7,https://cards.fabtcg.com/card/full-of-bravado-1/SUP178/
+SUP179,Full of Bravado,Guardian Action - Attack,3,2,,,"When this attacks or defends, if you control an aura of suspense, create a Confidence token.",Super Slam: SUP179 | Super Slam: SUP179-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP179.webp,images/SUP179.png,2,6,https://cards.fabtcg.com/card/full-of-bravado-2/SUP179/
+SUP180,Full of Bravado,Guardian Action - Attack,3,2,,,"When this attacks or defends, if you control an aura of suspense, create a Confidence token.",Super Slam: SUP180 | Super Slam: SUP180-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP180.webp,images/SUP180.png,3,5,https://cards.fabtcg.com/card/full-of-bravado-3/SUP180/
+SUP181,Story Beats,Guardian Action - Attack,3,2,,,"When this attacks or defends, you may put a suspense counter on, or remove one from, an aura of suspense you control.",Super Slam: SUP181 | Super Slam: SUP181-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP181.webp,images/SUP181.png,1,7,https://cards.fabtcg.com/card/story-beats-1/SUP181/
+SUP182,Story Beats,Guardian Action - Attack,3,2,,,"When this attacks or defends, you may put a suspense counter on, or remove one from, an aura of suspense you control.",Super Slam: SUP182 | Super Slam: SUP182-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP182.webp,images/SUP182.png,2,6,https://cards.fabtcg.com/card/story-beats-2/SUP182/
+SUP183,Story Beats,Guardian Action - Attack,3,2,,,"When this attacks or defends, you may put a suspense counter on, or remove one from, an aura of suspense you control.",Super Slam: SUP183 | Super Slam: SUP183-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP183.webp,images/SUP183.png,3,5,https://cards.fabtcg.com/card/story-beats-3/SUP183/
+SUP184,Bash Brute,Guardian Action - Attack,3,2,,,"If this is defended by a Brute card, this gets +1.
+
+When this hits a Brute hero, destroy an aura token they control.",Super Slam: SUP184 | Super Slam: SUP184-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP184.webp,images/SUP184.png,1,7,https://cards.fabtcg.com/card/bash-brute-1/SUP184/
+SUP185,Familiar Story,Guardian Action - Attack,3,2,,,"When 1 or more Guardian cards defend this, create a Confidence token.",Super Slam: SUP185 | Super Slam: SUP185-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP185.webp,images/SUP185.png,1,7,https://cards.fabtcg.com/card/familiar-story-1/SUP185/
+SUP186,Power Play,Guardian Action - Attack,3,3,,,"If this was played from arsenal, it gets +5.",Super Slam: SUP186 | Super Slam: SUP186-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP186.webp,images/SUP186.png,1,3,https://cards.fabtcg.com/card/power-play-1/SUP186/
+SUP187,Power Play,Guardian Action - Attack,3,3,,,"If this was played from arsenal, it gets +5.",Super Slam: SUP187 | Super Slam: SUP187-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP187.webp,images/SUP187.png,2,2,https://cards.fabtcg.com/card/power-play-2/SUP187/
+SUP188,Power Play,Guardian Action - Attack,3,3,,,"If this was played from arsenal, it gets +5.",GEM - Pack 3: GEM103 | GEM - Pack 3: GEM103-RF | Super Slam: SUP188 | Super Slam: SUP188-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP188.webp,images/SUP188.png,3,1,https://cards.fabtcg.com/card/power-play-3/SUP188/
+SUP189,Shoot Your Mouth Off,Guardian Action - Attack,3,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Confidence token.",Super Slam: SUP189 | Super Slam: SUP189-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP189.webp,images/SUP189.png,1,8,https://cards.fabtcg.com/card/shoot-your-mouth-off-1/SUP189/
+SUP190,Shoot Your Mouth Off,Guardian Action - Attack,3,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Confidence token.",Super Slam: SUP190 | Super Slam: SUP190-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP190.webp,images/SUP190.png,2,7,https://cards.fabtcg.com/card/shoot-your-mouth-off-2/SUP190/
+SUP191,Shoot Your Mouth Off,Guardian Action - Attack,3,2,,,"When the combat chain closes, if this didn't hit, the defending hero creates a Confidence token.",Super Slam: SUP191 | Super Slam: SUP191-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP191.webp,images/SUP191.png,3,6,https://cards.fabtcg.com/card/shoot-your-mouth-off-3/SUP191/
+SUP192,Short Shrift,Guardian Action - Attack,0,3,,,"If this has  greater than its base, it gets +1.
+
+Crush - When this deals 4 or more damage to a hero, they discard a card.",Super Slam: SUP192 | Super Slam: SUP192-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP192.webp,images/SUP192.png,2,3,https://cards.fabtcg.com/card/short-shrift-2/SUP192/
+SUP193,Small Problem,Guardian Action - Attack,0,3,,,"If this has  greater than its base, it gets +1.
+
+Crush - When this deals 4 or more damage to a hero, destroy an aura they control.",Super Slam: SUP193 | Super Slam: SUP193-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP193.webp,images/SUP193.png,2,3,https://cards.fabtcg.com/card/small-problem-2/SUP193/
+SUP194,Wee Wrecking Ball,Guardian Action - Attack,0,3,,,"If this has  greater than its base, it gets +1.
+
+Crush - When this deals 4 or more damage to a hero, destroy a card in their arsenal.",Super Slam: SUP194 | Super Slam: SUP194-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP194.webp,images/SUP194.png,2,3,https://cards.fabtcg.com/card/wee-wrecking-ball-2/SUP194/
+SUP195,Act of Glory,Guardian Instant - Aura,4,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +6.","Armory Deck - Pleiades, Superstar: APS011 | Armory Deck - Pleiades, Superstar: APS011-CC | Super Slam: SUP195 | Super Slam: SUP195-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP195.webp,images/SUP195.png,1,,https://cards.fabtcg.com/card/act-of-glory-1/SUP195/
+SUP196,Act of Glory,Guardian Instant - Aura,4,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +5.",Super Slam: SUP196 | Super Slam: SUP196-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP196.webp,images/SUP196.png,2,,https://cards.fabtcg.com/card/act-of-glory-2/SUP196/
+SUP197,Act of Glory,Guardian Instant - Aura,4,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +4.","Armory Deck - Pleiades, Superstar: APS022 | Armory Deck - Pleiades, Superstar: APS022-CC | Super Slam: SUP197 | Super Slam: SUP197-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP197.webp,images/SUP197.png,3,,https://cards.fabtcg.com/card/act-of-glory-3/SUP197/
+SUP198,Dramatic Pause,Guardian Instant - Aura,0,,,,"Suspense
+
+When this enters the arena, target defending action card gets +3 this chain link.",Super Slam: SUP198 | Super Slam: SUP198-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP198.webp,images/SUP198.png,1,,https://cards.fabtcg.com/card/dramatic-pause-1/SUP198/
+SUP199,Dramatic Pause,Guardian Instant - Aura,0,,,,"Suspense
+
+When this enters the arena, target defending action card gets +2 this chain link.",Super Slam: SUP199 | Super Slam: SUP199-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP199.webp,images/SUP199.png,2,,https://cards.fabtcg.com/card/dramatic-pause-2/SUP199/
+SUP200,Dramatic Pause,Guardian Instant - Aura,0,,,,"Suspense
+
+When this enters the arena, target defending action card gets +1 this chain link.",Super Slam: SUP200 | Super Slam: SUP200-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP200.webp,images/SUP200.png,3,,https://cards.fabtcg.com/card/dramatic-pause-3/SUP200/
+SUP201,Edge of Their Seats,Guardian Instant - Aura,3,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +5.","Armory Deck - Pleiades, Superstar: APS012 | Armory Deck - Pleiades, Superstar: APS012-CC | Super Slam: SUP201 | Super Slam: SUP201-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP201.webp,images/SUP201.png,1,,https://cards.fabtcg.com/card/edge-of-their-seats-1/SUP201/
+SUP202,Edge of Their Seats,Guardian Instant - Aura,3,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +4.",Super Slam: SUP202 | Super Slam: SUP202-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP202.webp,images/SUP202.png,2,,https://cards.fabtcg.com/card/edge-of-their-seats-2/SUP202/
+SUP203,Edge of Their Seats,Guardian Instant - Aura,3,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +3.","Armory Deck - Pleiades, Superstar: APS023 | Armory Deck - Pleiades, Superstar: APS023-CC | Super Slam: SUP203 | Super Slam: SUP203-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP203.webp,images/SUP203.png,3,,https://cards.fabtcg.com/card/edge-of-their-seats-3/SUP203/
+SUP204,Tension in the Air,Guardian Instant - Aura,2,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +4.","Armory Deck - Pleiades, Superstar: APS013 | Armory Deck - Pleiades, Superstar: APS013-CC | Super Slam: SUP204 | Super Slam: SUP204-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP204.webp,images/SUP204.png,1,,https://cards.fabtcg.com/card/tension-in-the-air-1/SUP204/
+SUP205,Tension in the Air,Guardian Instant - Aura,2,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +3.",Super Slam: SUP205 | Super Slam: SUP205-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP205.webp,images/SUP205.png,2,,https://cards.fabtcg.com/card/tension-in-the-air-2/SUP205/
+SUP206,Tension in the Air,Guardian Instant - Aura,2,3,,,"Suspense
+
+When this leaves the arena, your next attack this turn gets +2.","Armory Deck - Pleiades, Superstar: APS025 | Armory Deck - Pleiades, Superstar: APS025-CC | Super Slam: SUP206 | Super Slam: SUP206-RF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP206.webp,images/SUP206.png,3,,https://cards.fabtcg.com/card/tension-in-the-air-3/SUP206/
+SUP207,The Suspense is Killing Me,Guardian Instant - Aura,0,2,,,"Suspense
+
+Your first attack each turn gets +1.","Armory Deck - Pleiades, Superstar: APS026 | Armory Deck - Pleiades, Superstar: APS026-CC | Super Slam: SUP207 | Super Slam: SUP207-CF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP207.webp,images/SUP207.png,3,,https://cards.fabtcg.com/card/the-suspense-is-killing-me-3/SUP207/
+SUP208,To Be Continued...,Guardian Instant - Aura,0,2,,,"Suspense
+
+The first time you would be dealt damage each turn, prevent 1 of that damage.","Armory Deck - Pleiades, Superstar: APS027 | Armory Deck - Pleiades, Superstar: APS027-CC | Super Slam: SUP208 | Super Slam: SUP208-CF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP208.webp,images/SUP208.png,3,,https://cards.fabtcg.com/card/to-be-continued-3/SUP208/
+SUP209,What Happens Next?,Guardian Instant - Aura,0,2,,,"Suspense
+
+The first card with cost 1 or more you play each turn costs  less to play.","Armory Deck - Pleiades, Superstar: APS029 | Armory Deck - Pleiades, Superstar: APS029-CC | Super Slam: SUP209 | Super Slam: SUP209-CF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP209.webp,images/SUP209.png,3,,https://cards.fabtcg.com/card/what-happens-next-3/SUP209/
+SUP210,Sit!,Guardian Block,,2,,,"When this defends a Brute attack, this gets +3.",Super Slam: SUP210 | Super Slam: SUP210-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP210.webp,images/SUP210.png,1,,https://cards.fabtcg.com/card/sit-1/SUP210/
+SUP211,Helm of Hindsight,Generic Equipment - Head,,0,,,"Instant — , destroy this: Put target attack action card from your graveyard on top of your deck.",Pre-release - Super Slam: LGS414-CF | Super Slam: SUP211,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP211.webp,images/SUP211.png,,,https://cards.fabtcg.com/card/helm-of-hindsight/SUP211/
+SUP212,Garland of Spring,Generic Equipment - Chest,,0,,,Action — Destroy this: Gain . Go again,Pre-release - Super Slam: LGS415-CF | Super Slam: SUP212,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP212.webp,images/SUP212.png,,,https://cards.fabtcg.com/card/garland-of-spring/SUP212/
+SUP213,Punching Gloves,Generic Equipment - Arms,,0,,,"Action — , destroy this: The next attack action card you play this turn gets +2. Go again",Pre-release - Super Slam: LGS416-CF | Super Slam: SUP213,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP213.webp,images/SUP213.png,,,https://cards.fabtcg.com/card/punching-gloves/SUP213/
+SUP214,Toby Jugs,Generic Equipment - Legs,,0,,,"When this defends, you may pay . If you do, it gets +2 this turn.
+
+Blade Break",Pre-release - Super Slam: LGS417-CF | Super Slam: SUP214,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP214.webp,images/SUP214.png,,,https://cards.fabtcg.com/card/toby-jugs/SUP214/
+SUP215,Cutting Retort,Generic Action - Attack,0,3,,,"When this attacks a hero, you may pay up to . Destroy that many aura tokens with different names they control. If you do, this gets +1 for each aura destroyed this way.",Super Slam: SUP215 | Super Slam: SUP215-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP215.webp,images/SUP215.png,1,4,https://cards.fabtcg.com/card/cutting-retort-1/SUP215/
+SUP216,Overcrowded,Generic Action - Attack,0,2,,,"Ambush
+
+When this attacks or defends, it gets +1 +1 for each different name among aura tokens in the arena.",ProQuest - Season 8: LGS426-CF | Super Slam: SUP216 | Super Slam: SUP216-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP216.webp,images/SUP216.png,3,1,https://cards.fabtcg.com/card/overcrowded-3/SUP216/
+SUP217,Kick the Hornet's Nest,Generic Action - Attack,3,3,,,"When an opponent's effect puts this into your graveyard from anywhere, create a Confidence, Might, Toughness, and Vigor token.",Super Slam: SUP217 | Super Slam: SUP217-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP217.webp,images/SUP217.png,2,6,https://cards.fabtcg.com/card/kick-the-hornets-nest-2/SUP217/
+SUP218,Unwavering Resolve,Generic Action - Attack,3,2,,,"If you have no cards in your deck, this gets +4.
+
+If this is defended by 3 or more cards, it gets go again.",Super Slam: SUP218 | Super Slam: SUP218-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP218.webp,images/SUP218.png,1,6,https://cards.fabtcg.com/card/unwavering-resolve-1/SUP218/
+SUP219,Beat the Same Drum,Generic Action,0,3,,,"If you've controlled an Agility token this turn, create an Agility token, then repeat for Confidence, Might, Toughness, and Vigor.
+
+Go again",Super Slam: SUP219 | Super Slam: SUP219-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP219.webp,images/SUP219.png,3,,https://cards.fabtcg.com/card/beat-the-same-drum-3/SUP219/
+SUP220,Time Flies When You're Having Fun,Generic Action,0,2,,,"The next time an attack action card hits a hero this turn, you may destroy an aura they control.
+
+If this was played from arsenal, the next attack action card you play this turn gets +3.
+
+Go again",Super Slam: SUP220 | Super Slam: SUP220-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP220.webp,images/SUP220.png,1,,https://cards.fabtcg.com/card/time-flies-when-youre-having-fun-1/SUP220/
+SUP221,Bluster Buff,Generic Action - Attack,1,3,,,"When this attacks, it gets -1 unless you pay .",Super Slam: SUP221 | Super Slam: SUP221-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP221.webp,images/SUP221.png,1,6,https://cards.fabtcg.com/card/bluster-buff-1/SUP221/
+SUP222,Chest Puff,Generic Action - Attack,2,3,,,"When this attacks, it gets -1 unless you pay .",Super Slam: SUP222 | Super Slam: SUP222-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP222.webp,images/SUP222.png,1,7,https://cards.fabtcg.com/card/chest-puff-1/SUP222/
+SUP223,Look Tuff,Generic Action - Attack,3,3,,,"When this attacks, it gets -1 unless you pay .",Super Slam: SUP223 | Super Slam: SUP223-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP223.webp,images/SUP223.png,1,8,https://cards.fabtcg.com/card/look-tuff-1/SUP223/
+SUP224,Punch Above Your Weight,Generic Action - Attack,0,2,,,"When this attacks, you may pay . If you do, this gets +5.",Marketing - Preview Partners Super Slam: FAB374-CF | Super Slam: SUP224 | Super Slam: SUP224-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP224.webp,images/SUP224.png,1,2,https://cards.fabtcg.com/card/punch-above-your-weight-1/SUP224/
+SUP225,Punch Above Your Weight,Generic Action - Attack,0,2,,,"When this attacks, you may pay . If you do, this gets +4.",Super Slam: SUP225 | Super Slam: SUP225-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP225.webp,images/SUP225.png,2,2,https://cards.fabtcg.com/card/punch-above-your-weight-2/SUP225/
+SUP226,Punch Above Your Weight,Generic Action - Attack,0,2,,,"When this attacks, you may pay . If you do, this gets +3.",Super Slam: SUP226 | Super Slam: SUP226-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP226.webp,images/SUP226.png,3,2,https://cards.fabtcg.com/card/punch-above-your-weight-3/SUP226/
+SUP227,Brothers in Arms,Generic Action - Attack,2,2,,,"When this defends, you may pay . If you do, it gets +2.",Super Slam: SUP227 | Uprising: UPR203 | Uprising: UPR203-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP227.webp,images/SUP227.png,1,6,https://cards.fabtcg.com/card/brothers-in-arms-1/SUP227/
+SUP228,Brothers in Arms,Generic Action - Attack,2,2,,,"When this defends, you may pay . If you do, it gets +2.",Super Slam: SUP228 | Uprising: UPR204 | Uprising: UPR204-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP228.webp,images/SUP228.png,2,5,https://cards.fabtcg.com/card/brothers-in-arms-2/SUP228/
+SUP229,Brothers in Arms,Generic Action - Attack,2,2,,,"When this defends, you may pay . If you do, it gets +2.",Road to Nationals - 2022: FAB093-RF | Super Slam: SUP229 | Uprising: UPR205 | Uprising: UPR205-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP229.webp,images/SUP229.png,3,4,https://cards.fabtcg.com/card/brothers-in-arms-3/SUP229/
+SUP230,Feisty Locals,Generic Action - Attack,0,2,,,"If this is defended by an action card, this gets +2.",Benji - Blitz Deck: BEN011 | Outsiders: OUT207 | Outsiders: OUT207-RF | Super Slam: SUP230,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP230.webp,images/SUP230.png,1,3,https://cards.fabtcg.com/card/feisty-locals-1/SUP230/
+SUP231,Feisty Locals,Generic Action - Attack,0,2,,,"If this is defended by an action card, this gets +2.",Outsiders: OUT208 | Outsiders: OUT208-RF | Super Slam: SUP231,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP231.webp,images/SUP231.png,2,2,https://cards.fabtcg.com/card/feisty-locals-2/SUP231/
+SUP232,Feisty Locals,Generic Action - Attack,0,2,,,"If this is defended by an action card, this gets +2.",Outsiders: OUT209 | Outsiders: OUT209-RF | Super Slam: SUP232,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP232.webp,images/SUP232.png,3,1,https://cards.fabtcg.com/card/feisty-locals-3/SUP232/
+SUP233,Right Behind You,Generic Action - Attack,3,2,,,"When this defends together with another card from hand, this gets +1 and look at the top card of your deck. You may put it on the bottom.",Super Slam: SUP233 | Super Slam: SUP233-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP233.webp,images/SUP233.png,1,7,https://cards.fabtcg.com/card/right-behind-you-1/SUP233/
+SUP234,Right Behind You,Generic Action - Attack,3,2,,,"When this defends together with another card from hand, this gets +1 and look at the top card of your deck. You may put it on the bottom.",Super Slam: SUP234 | Super Slam: SUP234-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP234.webp,images/SUP234.png,2,6,https://cards.fabtcg.com/card/right-behind-you-2/SUP234/
+SUP235,Right Behind You,Generic Action - Attack,3,2,,,"When this defends together with another card from hand, this gets +1 and look at the top card of your deck. You may put it on the bottom.",Super Slam: SUP235 | Super Slam: SUP235-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP235.webp,images/SUP235.png,3,5,https://cards.fabtcg.com/card/right-behind-you-3/SUP235/
+SUP236,Prime the Crowd,Generic Action,2,2,,,"The next attack action card you play this turn gets +4.
+
+The crowd cheers each Revered hero.
+
+The crowd boos each Reviled hero.
+
+Go again",Super Slam: SUP236 | Super Slam: SUP236-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP236.webp,images/SUP236.png,1,,https://cards.fabtcg.com/card/prime-the-crowd-1/SUP236/
+SUP237,Prime the Crowd,Generic Action,2,2,,,"The next attack action card you play this turn gets +3.
+
+The crowd cheers each Revered hero.
+
+The crowd boos each Reviled hero.
+
+Go again",Super Slam: SUP237 | Super Slam: SUP237-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP237.webp,images/SUP237.png,2,,https://cards.fabtcg.com/card/prime-the-crowd-2/SUP237/
+SUP238,Prime the Crowd,Generic Action,2,2,,,"The next attack action card you play this turn gets +2.
+
+The crowd cheers each Revered hero.
+
+The crowd boos each Reviled hero.
+
+Go again",Super Slam: SUP238 | Super Slam: SUP238-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP238.webp,images/SUP238.png,3,,https://cards.fabtcg.com/card/prime-the-crowd-3/SUP238/
+SUP243,Cracked Bauble,Generic Resource,,,,,,Arcane Rising: ARC218 | Crucible of War: CRU195-RF | Tales of Aria: ELE237 | The Hunted: HNT245 | Heavy Hitters: HVY244 | Armory - Season 6: LGS083-CF | Monarch: MON306 | Part the Mistveil: MST224 | Outsiders: OUT238 | Rosetta: ROS238 | Welcome to Rathe - Unlimited Revised: R-WTR224 | High Seas: SEA246 | Super Slam: SUP243 | Arcane Rising - Unlimited: U-ARC218 | Crucible of War - Unlimited: U-CRU195-RF | Tales of Aria - Unlimited: U-ELE237 | Monarch - Unlimited: U-MON306 | Uprising: UPR224 | Welcome to Rathe - Unlimited: U-WTR224 | Welcome to Rathe: WTR224,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP243.webp,images/SUP243.png,2,,https://cards.fabtcg.com/card/cracked-bauble-2/SUP243/
+SUP244,Flick Knives,Assassin / Ninja Equipment - Arms,,1,,,"Once per Turn Attack Reaction — 0: Target dagger you control that isn't on the active chain link deals 1 damage to target hero. If damage is dealt this way, the dagger has hit. Destroy the dagger.
+
+Blade Break",Premier Organized Play - Outsiders: FAB124-GF | Outsiders: OUT139-CF | Outsiders: OUT139-RF | Super Slam: SUP244 | Super Slam: SUP244-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP244.webp,images/SUP244.png,,,https://cards.fabtcg.com/card/flick-knives/SUP244/
+SUP245,Hunter or Hunted?,Assassin Defense Reaction,3,4,,,"When this defends, name a card. The attacking hero reveals the top card of their deck. If it's the named card, banish it, search their hand, deck, and arsenal for up to 3 cards with that name and banish them, then they shuffle.
+
+Contract - While this is defending, you are contracted to banish opponents' cards with the chosen name. Whenever you complete this contract, create a Silver token.",Super Slam: SUP245 | Super Slam: SUP245-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP245.webp,images/SUP245.png,3,,https://cards.fabtcg.com/card/hunter-or-hunted-3/SUP245/
+SUP246,Tempest Palm Gustwave,Ninja Action - Attack,0,3,,,"Combo - If Surging Strike was the last attack this combat chain, this gets +2.
+
+If this is played at chain link 3 or higher, this gets go again.",Super Slam: SUP246 | Super Slam: SUP246-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP246.webp,images/SUP246.png,2,3,https://cards.fabtcg.com/card/tempest-palm-gustwave-2/SUP246/
+SUP247,Golden Galea,Warrior Equipment - Head,,2,,,"Legendary Olympia Specialization
+
+This counts as a Gold.
+
+Temper",Super Slam: SUP247 | Super Slam: SUP247-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP247.webp,images/SUP247.png,,,https://cards.fabtcg.com/card/golden-galea/SUP247/
+SUP248,Golden Heart Plate,Warrior Equipment - Chest,,2,,,"Legendary Olympia Specialization
+
+This counts as a Gold.
+
+Temper",Super Slam: SUP248 | Super Slam: SUP248-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP248.webp,images/SUP248.png,,,https://cards.fabtcg.com/card/golden-heart-plate/SUP248/
+SUP249,Golden Gauntlets,Warrior Equipment - Arms,,2,,,"Legendary Olympia Specialization
+
+This counts as a Gold.
+
+Temper",Super Slam: SUP249 | Super Slam: SUP249-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP249.webp,images/SUP249.png,,,https://cards.fabtcg.com/card/golden-gauntlets/SUP249/
+SUP250,Golden Gait,Warrior Equipment - Legs,,2,,,"Legendary Olympia Specialization
+
+This counts as a Gold.
+
+Temper",Super Slam: SUP250 | Super Slam: SUP250-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP250.webp,images/SUP250.png,,,https://cards.fabtcg.com/card/golden-gait/SUP250/
+SUP251,Beat of the Ironsong,Warrior Attack Reaction,0,3,,,"Choose X+1, where X is the number of +1 counters on an attacking Dawnblade;
+
+Target Dawnblade attack gets +1.
+
+Target Dawnblade attack gets go again.
+
+Cards defending target Dawnblade attack can't gain .
+
+Damage target Dawnblade attack would deal can't be prevented.",Super Slam: SUP251 | Super Slam: SUP251-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP251.webp,images/SUP251.png,3,,https://cards.fabtcg.com/card/beat-of-the-ironsong-3/SUP251/
+SUP252,Blood Follows Blade,Warrior Attack Reaction,0,3,,,"Kassai Specialization
+
+Target sword attack gets go again and ""When this hits, create a Cintari Sellsword token.""",Super Slam: SUP252 | Super Slam: SUP252-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP252.webp,images/SUP252.png,2,,https://cards.fabtcg.com/card/blood-follows-blade-2/SUP252/
+SUP253,Adaptive Alpha Mold,Mechanologist Equipment - Base,,1,,,"Modular
+
+Action — 0: Equip this to another equipment zone.
+
+Battleworn",Super Slam: SUP253 | Super Slam: SUP253-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP253.webp,images/SUP253.png,,,https://cards.fabtcg.com/card/adaptive-alpha-mold/SUP253/
+SUP254,Backspin Thrust,Mechanologist Action - Attack,0,3,,,Once per Turn Instant —  a cog you control: This gets +1 or go again.,Super Slam: SUP254 | Super Slam: SUP254-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP254.webp,images/SUP254.png,1,4,https://cards.fabtcg.com/card/backspin-thrust-1/SUP254/
+SUP255,Hit the Gas,Mechanologist Action,0,3,,,"Maxx Specialization
+
+Turn any number of Hyper Drivers in your banished zone face-down and gain that many action points. If 3 or more cards are turned face-down this way, draw a card.",Super Slam: SUP255 | Super Slam: SUP255-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP255.webp,images/SUP255.png,3,,https://cards.fabtcg.com/card/hit-the-gas-3/SUP255/
+SUP256,New Horizon,Ranger Equipment - Head,,2,,,"If you have a face-up card in your arsenal, you have an additional arsenal zone.
+
+When this is destroyed, destroy all cards in your arsenal.
+
+Blade Break",Tales of Aria: ELE213-CF | Premier Organized Play - Tales of Aria: FAB050-GF | Super Slam: SUP256 | Super Slam: SUP256-RF | Tales of Aria - Unlimited: U-ELE213-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP256.webp,images/SUP256.png,,,https://cards.fabtcg.com/card/new-horizon/SUP256/
+SUP257,Mage Hunter Arrow,Ranger Action - Arrow Attack,1,3,,,"Instant — Destroy this: The next time you would be dealt arcane damage this turn, prevent 3 of that damage. Activate this only while this is face-up in your arsenal.
+
+When this hits a Runeblade or Wizard hero, you may destroy an aura they control.",Super Slam: SUP257 | Super Slam: SUP257-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP257.webp,images/SUP257.png,1,5,https://cards.fabtcg.com/card/mage-hunter-arrow-1/SUP257/
+SUP258,Take the Bait,Ranger Action,0,3,,,"Riptide Specialization
+
+Search your deck for a card, then shuffle and put it on top.
+
+Create a Bait token under an opponent's control.
+
+Go again",Super Slam: SUP258 | Super Slam: SUP258-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP258.webp,images/SUP258.png,1,,https://cards.fabtcg.com/card/take-the-bait-1/SUP258/
+SUP259,Bait,Ranger Token - Aura,,,,,"You can't play or activate cards you own.
+
+Action — Destroy this when the chain link resolves: Attack
+
+Once per Turn Attack Reaction — 0: This gets +1 and go again.",Super Slam: SUP259,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP259.webp,images/SUP259.png,,0,https://cards.fabtcg.com/card/bait/SUP259/
+SUP260,Parched Terrain,Draconic Instant - Aura,1,,,,"Heroes can't gain .
+
+At the beginning of your end phase, put a sand counter on this, then destroy it unless you banish a red card from your graveyard for each sand counter on it.",Super Slam: SUP260 | Super Slam: SUP260-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP260.webp,images/SUP260.png,1,,https://cards.fabtcg.com/card/parched-terrain-1/SUP260/
+SUP261,Felling of the Crown,Earth Action - Attack,3,3,,,"If there are 4 or more Earth cards in your banished zone, this gets +4.
+
+Decompose - When this attacks, you may banish 2 Earth cards and an action card from your graveyard. If you do, each hero puts a card from their hand on the bottom of their deck.",Rosetta: ROS031 | Rosetta: ROS031-RF | Super Slam: SUP261,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP261.webp,images/SUP261.png,1,4,https://cards.fabtcg.com/card/felling-of-the-crown-1/SUP261/
+SUP262,Plow Under,Earth Action - Attack,2,3,,,"If there are 4 or more Earth cards in your banished zone, this gets +4.
+
+Decompose - When this attacks, you may banish 2 Earth cards and an action card from your graveyard. If you do, each hero puts a card from their arsenal on the bottom of their deck.",Rosetta: ROS032 | Rosetta: ROS032-RF | Super Slam: SUP262,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP262.webp,images/SUP262.png,2,2,https://cards.fabtcg.com/card/plow-under-2/SUP262/
+SUP263,Channel the Tranquil Domain,Earth Action - Aura,3,3,,,"Go again
+
+When this enters the arena and at the start of your action phase, put another target aura on the bottom of its owner's deck.
+
+Channel Earth - At the beginning of your end phase, put a flow counter on this, then destroy it unless you put an Earth card from your pitch zone on the bottom of your deck for each flow counter on it.",Super Slam: SUP263 | Super Slam: SUP263-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP263.webp,images/SUP263.png,2,,https://cards.fabtcg.com/card/channel-the-tranquil-domain-2/SUP263/
+SUP264,Light Up the Leaves,Earth Wizard Action,3,3,,,"Deal 6 arcane damage to any target.
+
+Instant — Discard this and an Earth card: Prevent the next 6 arcane damage target source would deal this turn.",Super Slam: SUP264 | Super Slam: SUP264-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP264.webp,images/SUP264.png,1,,https://cards.fabtcg.com/card/light-up-the-leaves-1/SUP264/
+SUP265,Angelic Attendant,Light Illusionist Action,0,3,,,"Awaken target figment you control.
+
+Put this into your soul.
+
+Go again",Super Slam: SUP265 | Super Slam: SUP265-CF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP265.webp,images/SUP265.png,2,,https://cards.fabtcg.com/card/angelic-attendant-2/SUP265/
+SUP266,Battlefield Beacon,Light Warrior Action - Attack,0,3,,,"When this attacks, choose 1 for each card you've banished from your soul this combat chain. You may choose the same mode up to 3 times;
+
+Create a Courage token.
+
+Create a Toughness token.
+
+Create a Vigor token.",Super Slam: SUP266 | Super Slam: SUP266-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP266.webp,images/SUP266.png,2,3,https://cards.fabtcg.com/card/battlefield-beacon-2/SUP266/
+SUP267,"Gallow, End of the Line",Pirate Necromancer Action - Ally,3,3,,,"Action — ,: Attack
+
+Instant — , discard a card with watery grave: Until end of turn, effects controlled by opponents don't trigger when their attacks hit.
+
+Watery Grave",Super Slam: SUP267 | Super Slam: SUP267-MV,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP267.webp,images/SUP267.png,2,4,https://cards.fabtcg.com/card/gallow-end-of-the-line-2/SUP267/
+SUP268,Catch of the Day,Pirate Ranger Action,0,3,,,"Your next arrow attack this turn gets +2.
+
+If a go fish effect would trigger this turn, instead it triggers twice.
+
+Go again",Super Slam: SUP268 | Super Slam: SUP268-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP268.webp,images/SUP268.png,3,,https://cards.fabtcg.com/card/catch-of-the-day-3/SUP268/
+SUP269,Painful Passage,Shadow Runeblade Action,0,3,,,"You may banish an attack action card from your hand. If you do, it gets +3 or go again until end of turn.
+
+Go again",Super Slam: SUP269 | Super Slam: SUP269-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP269.webp,images/SUP269.png,1,,https://cards.fabtcg.com/card/painful-passage-1/SUP269/
+SUP270-CF,Warmonger's Diplomacy,Generic Action,0,3,,,"Starting with the hero to your left, each hero chooses war or peace.
+
+If they choose war, the only actions they may play or activate during their next turn are weapon and attack actions.
+
+If they choose peace, the only actions they may play or activate during their next turn are non-weapon non-attack actions.",Dusk till Dawn: DTD230 | Dusk till Dawn: DTD230-RF | Super Slam: SUP270-CF | Super Slam: SUP270-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP270-CF.webp,images/SUP270-CF.png,3,,https://cards.fabtcg.com/card/warmongers-diplomacy-3/SUP270-CF/
+SUP271,Snag,Generic Instant,0,,,,"Attack action cards can't gain  from their own effects, or the effects of attack reaction cards this turn.",Crucible of War: CRU182 | Crucible of War: CRU182-RF | Super Slam: SUP271 | Crucible of War - Unlimited: U-CRU182 | Crucible of War - Unlimited: U-CRU182-RF,https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP271.webp,images/SUP271.png,3,,https://cards.fabtcg.com/card/snag-3/SUP271/
+SUP272-CF,Tiara of Suspense,Revered Guardian Equipment - Head,,2,,,"Instant — Destroy this: Put a suspense counter on an aura of suspense you control. Activate this only if you've been cheered this turn.
+
+Guardwell","Armory Deck - Pleiades, Superstar: APS004-RF | Super Slam: SUP272-CF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP272-CF.webp,images/SUP272-CF.png,,,https://cards.fabtcg.com/card/tiara-of-suspense/SUP272-CF/
+SUP273-CF,Virtuoso Bodice,Guardian Equipment - Chest,,2,,,"When this defends, you may remove a suspense counter from an aura you control. If you do, gain .
+
+Blade Break","Armory Deck - Pleiades, Superstar: APS005-RF | Super Slam: SUP273-CF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP273-CF.webp,images/SUP273-CF.png,,,https://cards.fabtcg.com/card/virtuoso-bodice/SUP273-CF/
+SUP274-CF,Attention Grabbers,Guardian Equipment - Arms,,1,,,"When this defends, you may remove a suspense counter from an aura you control. If you do, this gets +2 this chain link.
+
+Blade Break","Armory Deck - Pleiades, Superstar: APS006-RF | Super Slam: SUP274-CF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP274-CF.webp,images/SUP274-CF.png,,,https://cards.fabtcg.com/card/attention-grabbers/SUP274-CF/
+SUP275-CF,Boots to the Boards,Revered Equipment - Legs,,2,,,"When this defends, you may pay up to . Create that many Toughness tokens.
+
+Temper","Armory Deck - Pleiades, Superstar: APS007-RF | Super Slam: SUP275-CF",https://d2wlb52bya4y8z.cloudfront.net/media/cards/large/SUP275-CF.webp,images/SUP275-CF.png,,,https://cards.fabtcg.com/card/boots-to-the-boards/SUP275-CF/
